@@ -1,4 +1,3 @@
-
 # Smart Industrial Automation
 
 Interaktive Simulation einer industriellen
@@ -89,3 +88,11 @@ Maschinen oder sicherheitskritischer Anlagen geeignet.
 ## Autor
 
 Mahmud Ibrahim
+
+## Portfolio
+
+[Weitere Lernprojekte / More learning projects](https://github.com/mahmud-ibrahim-tech)
+
+## Online-Demo
+
+[Streamlit-Anwendung öffnen](https://mahmud-industrial-automation.streamlit.app) (Verfügbarkeit nicht erneut geprüft.)
