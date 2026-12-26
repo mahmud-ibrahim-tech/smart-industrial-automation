@@ -95,4 +95,4 @@ Mahmud Ibrahim
 
 ## Online-Demo
 
-[Streamlit-Anwendung öffnen](https://mahmud-industrial-automation.streamlit.app) (Verfügbarkeit nicht erneut geprüft.)
+[Streamlit-Anwendung öffnen](https://mahmud-industrial-automation.streamlit.app) (Kostenloser Dienst; die Anwendung kann bei Inaktivität pausieren.)
