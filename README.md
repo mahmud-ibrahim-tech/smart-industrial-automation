@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/mahmud-ibrahim-tech/mahmud-ibrahim-tech/main/docs/logo.webp" alt="MI LAB" width="72"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/mahmud-ibrahim-tech/mahmud-ibrahim-tech/main/docs/logo.webp" alt="Mahmud Ibrahim" width="72"></p>
 
 # Smart Industrial Automation
 
@@ -6,7 +6,7 @@
 
 Eine interaktive Lernsimulation einer Fertigungsanlage mit Förderband, Sensorik und HMI.
 
-[**Interaktive Demo öffnen**](https://mahmud-industrial-automation.streamlit.app/) · [Tests & GitHub Actions](https://github.com/mahmud-ibrahim-tech/smart-industrial-automation/actions) · [MI LAB Portfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/)
+[**Interaktive Demo öffnen**](https://mahmud-industrial-automation.streamlit.app/) · [Tests & GitHub Actions](https://github.com/mahmud-ibrahim-tech/smart-industrial-automation/actions) · [Technikportfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/)
 
 ## Einblick in die Live-Demo
 
@@ -129,9 +129,9 @@ Maschinen oder sicherheitskritischer Anlagen geeignet.
 
 Mahmud Ibrahim
 
-## MI LAB — Engineering Portfolio
+## Mahmud Ibrahim — Engineering Portfolio
 
-[Interactive MI LAB portfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/) · [LinkedIn](https://www.linkedin.com/in/mahmud-ibrahim-tech/)
+[Interactive Mahmud Ibrahim portfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/) · [LinkedIn](https://www.linkedin.com/in/mahmud-ibrahim-tech/)
 
 Explore all five independent learning simulations and interactive challenges in one place.
 
@@ -142,3 +142,8 @@ Explore all five independent learning simulations and interactive challenges in 
 ## Online-Demo
 
 [Streamlit-Anwendung öffnen](https://mahmud-industrial-automation.streamlit.app) (Kostenloser Dienst; die Anwendung kann bei Inaktivität pausieren.)
+
+
+## Herkunft, Rechte und Datenschutz
+
+[Quellen- und Rechtehinweise](SOURCE_PROVENANCE.md) · [Drittanbieter-Lizenzen](THIRD_PARTY_NOTICES.md) · [Nutzungs- und Datenschutzhinweise](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/privacy.html). Lernprojekt mit KI-Unterstützung; keine industrielle Zertifizierung oder geschäftliche Zugehörigkeit.
