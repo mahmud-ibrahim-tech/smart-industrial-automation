@@ -1,4 +1,36 @@
+<p align="center"><img src="https://raw.githubusercontent.com/mahmud-ibrahim-tech/mahmud-ibrahim-tech/main/docs/logo.webp" alt="MI LAB" width="72"></p>
+
 # Smart Industrial Automation
+
+**Wie kann eine Produktionsanlage Produkte erkennen, prüfen, sortieren und auf Störungen reagieren?**
+
+Eine interaktive Lernsimulation einer Fertigungsanlage mit Förderband, Sensorik und HMI.
+
+[**Interaktive Demo öffnen**](https://mahmud-industrial-automation.streamlit.app/) · [Tests & GitHub Actions](https://github.com/mahmud-ibrahim-tech/smart-industrial-automation/actions) · [MI LAB Portfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/)
+
+## So funktioniert das Modell
+
+```mermaid
+flowchart LR
+  A["Förderband / Produkte"] --> B["Simulierte Sensorik"]
+  B --> C["Steuerungslogik"]
+  C --> D["Qualitätsprüfung"]
+  D --> E["Sortierung"]
+  C --> F["HMI und Ereignisse"]
+  G["Störung / Not-Aus"] --> C
+```
+
+*Vereinfachtes Funktionsmodell, keine industrielle Schaltungs- oder Sicherheitsdokumentation.*
+
+## Selbst ausprobieren
+
+Fördergeschwindigkeit verändern, eine Motorstörung auslösen und das Verhalten beim Neustart beobachten. Anschließend die Ereignisse und die Qualitätsstatistik prüfen.
+
+**Fragen zum Weiterlernen:** Warum sollte eine Anlage nach einem Not-Aus nicht unkontrolliert anlaufen? Welche zusätzlichen Schutzmechanismen braucht eine reale Anlage?
+
+---
+
+## Technische Dokumentation
 
 Interaktive Simulation einer industriellen
 Produktionsanlage mit HMI-Dashboard.
