@@ -1,5 +1,3 @@
-<p align="center"><img src="https://raw.githubusercontent.com/mahmud-ibrahim-tech/mahmud-ibrahim-tech/main/docs/logo.webp" alt="Mahmud Ibrahim" width="72"></p>
-
 # Smart Industrial Automation
 
 **Wie kann eine Produktionsanlage Produkte erkennen, prüfen, sortieren und auf Störungen reagieren?**
